@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="127" height="40" viewBox="0 0 127 40" role="img" aria-label="Assinar">
+<rect width="127" height="40" rx="10" fill="#F15F2C"/>
+<text x="18" y="25.5" fill="#ffffff" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,'Noto Sans','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="700">Assinar</text>
+<text x="111" y="26" fill="#ffffff" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,'Noto Sans','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="700" text-anchor="end">→</text>
+</svg>
